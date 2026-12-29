@@ -1,0 +1,1 @@
+The PDB files store the charges calculated based on the PNC method, and all input files related to the 8UTG and 1F7Y systems (including PLUMED parameter files, reference structure PDB file, GROMACS and AMBER MD protocol files, parameter files of different force fields, topology files, and script execution file) have been uploaded
